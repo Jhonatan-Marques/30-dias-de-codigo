@@ -1,38 +1,46 @@
-
-# 👋 Olá! Seja bem-vindo ao meu GitHub
+# 👋 Olá! Seja bem-vindo ao meu GitHub!
 
 ## 🚀 Sobre mim
 
-Sou um estudante de programação iniciando minha jornada
-no desenvolvimento de software.
+Sou estudante de programação e estou iniciando minha jornada no desenvolvimento de software.
 
-Estou aprendendo programação e desenvolvendo projetos
-práticos para evoluir minhas habilidades.
+Tenho interesse em tecnologia, Inteligência Artificial e desenvolvimento de jogos. Meu objetivo é aprender, criar projetos práticos e desenvolver minhas habilidades como programador.
 
-## 🎯 Meus objetivos
-
-- Aprender HTML, CSS e JavaScript.
-- Desenvolver projetos reais.
-- Aprender Git e GitHub.
-- Construir um portfólio profissional.
-- Conquistar minha primeira oportunidade como desenvolvedor.
+Atualmente, estou estudando Python e Engenharia de Prompt pelo Curso em Vídeo.
 
 ## 📚 Atualmente estudando
 
-- HTML
-- CSS
-- JavaScript
-- Lógica de programação
-- Git e GitHub
+- 🐍 Python e lógica de programação.
+- 🤖 Inteligência Artificial.
+- 🧠 Engenharia de Prompt.
+- 🔧 Git e GitHub.
+
+## 🎯 Áreas de interesse
+
+- Desenvolvimento de software com Python.
+- Inteligência Artificial e aplicações com IA.
+- Desenvolvimento de jogos 2D e 3D.
+- Animação e criação de projetos com auxílio de IA.
+
+## 💻 Meus objetivos
+
+- Construir uma base sólida em programação.
+- Aprender a desenvolver aplicações com Python.
+- Explorar ferramentas e aplicações de Inteligência Artificial.
+- Criar meus primeiros jogos e projetos interativos.
+- Desenvolver projetos práticos para meu portfólio.
+- Compartilhar minha evolução e conquistar oportunidades na área de tecnologia.
 
 ## 📅 Desafio: 30 dias de código
 
-Estou criando projetos e registrando minha evolução
-diariamente durante 30 dias.
+Estou registrando minha jornada de aprendizado durante 30 dias, compartilhando exercícios, estudos e pequenos projetos.
 
-## 💻 Minha jornada
+O objetivo é praticar programação, aprender novas ferramentas e acompanhar minha evolução.
 
-Acredito que a melhor maneira de aprender programação
-é praticando, errando, corrigindo e evoluindo.
+## 🌱 Minha jornada
+
+Acredito que aprender programação exige dedicação, prática e curiosidade.
+
+Estou começando do zero, disposto a aprender, experimentar, cometer erros e evoluir a cada projeto.
 
 **Um passo de cada vez!** 🚀

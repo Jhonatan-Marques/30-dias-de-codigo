@@ -37,6 +37,16 @@ Estou registrando minha jornada de aprendizado durante 30 dias, compartilhando e
 
 O objetivo é praticar programação, aprender novas ferramentas e acompanhar minha evolução.
 
+### 📖 Diário de evolução
+
+| Dia | Conteúdo | Exercícios | Registro |
+|---|---|---|---|
+| Dia 01 | Início da jornada | — | [Acessar](./dia-01/aprendizado.md) |
+| Dia 02 | Python — Listas (Parte 1) | 78 a 83 | [Acessar](./dia-02/aprendizado.md) |
+| Dia 03 | Python — Listas (Parte 2) | 84 a 89 | [Acessar](./dia-03/aprendizado.md) |
+
+**Progresso:** 3 registros publicados de uma jornada de 30 dias.
+
 ## 🌱 Minha jornada
 
 Acredito que aprender programação exige dedicação, prática e curiosidade.

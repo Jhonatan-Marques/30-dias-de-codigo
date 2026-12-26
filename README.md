@@ -45,8 +45,9 @@ O objetivo é praticar programação, aprender novas ferramentas e acompanhar mi
 | Dia 02 | Python — Listas (Parte 1) | 78 a 83 | [Acessar](./dia-02/aprendizado.md) |
 | Dia 03 | Python — Listas (Parte 2) | 84 a 89 | [Acessar](./dia-03/aprendizado.md) |
 | Dia 04 | Python — Dicionários e Estruturas Compostas | 90 a 95 | [Acessar](./dia-04/aprendizado.md) |
+| Dia 05 | Python — Funções e Engenharia de Prompt | 96 a 100 | [Acessar](./dia-05/aprendizado.md) |
 
-**Progresso:** 4 registros publicados de uma jornada de 30 dias.
+**Progresso:** 5 registros publicados de uma jornada de 30 dias.
 ## 🌱 Minha jornada
 
 Acredito que aprender programação exige dedicação, prática e curiosidade.
